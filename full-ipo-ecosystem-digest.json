@@ -1,0 +1,59 @@
+{
+  "last_updated": "2025-11-03T00:00:00Z",
+  "digest_title": "Weekly AI + Tech IPO Ecosystem Digest",
+  "focus_sectors": [
+    "AI & Machine Learning",
+    "GPU / Data Center Infrastructure",
+    "Cloud Computing & SaaS",
+    "Cybersecurity & Cloud Security",
+    "Healthcare / Biotech / Diagnostics",
+    "Renewable Energy / Clean Tech",
+    "Fintech / Financial Infrastructure",
+    "Consumer Tech / Media / Social Platforms"
+  ],
+  "upcoming_ipos": [
+    {
+      "company": "CoreWeave",
+      "sector": "AI Infrastructure",
+      "expected_listing": "2025-11-15",
+      "exchange": "NASDAQ",
+      "estimated_valuation": "$18B",
+      "notes": "GPU cloud computing leader; strong enterprise demand."
+    },
+    {
+      "company": "Cerebras Systems",
+      "sector": "AI Chips / Hardware",
+      "expected_listing": "2025-12-05",
+      "exchange": "NYSE",
+      "estimated_valuation": "$9B",
+      "notes": "Specializes in AI wafer-scale processors."
+    }
+  ],
+  "recent_ipos": [
+    {
+      "company": "Hugging Face",
+      "sector": "AI / LLM Platform",
+      "ipo_date": "2025-10-25",
+      "exchange": "NASDAQ",
+      "performance_1w": "+18%"
+    }
+  ],
+  "watchlist_updates": [
+    {
+      "company": "Lambda Labs",
+      "status": "Pre-IPO Funding Round Closed",
+      "round_value": "$500M Series E",
+      "potential_ipo_window": "Q2 2026"
+    },
+    {
+      "company": "Anthropic",
+      "status": "IPO Under SEC Review",
+      "notes": "Expected mid-2026; filed confidentially."
+    }
+  ],
+  "macro_trends": [
+    "AI infrastructure valuations remain high as GPU demand surges.",
+    "Cybersecurity IPO pipeline accelerating post-Zscaler’s strong earnings.",
+    "Healthcare diagnostics startups gaining renewed investor attention."
+  ]
+}
